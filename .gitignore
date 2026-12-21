@@ -3,3 +3,5 @@ www/
 .apps/
 .phptidy-cache
 *.phptidybak~
+
+Gemfile.lock
